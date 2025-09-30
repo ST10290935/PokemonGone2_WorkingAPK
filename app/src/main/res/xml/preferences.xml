@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 1. Map rotation toggle -->
+    <SwitchPreferenceCompat
+        android:key="pref_map_rotation"
+        android:title="Enable Map Rotation"
+        android:defaultValue="true" />
+
+    <!-- 2. Avatar size -->
+    <ListPreference
+        android:key="pref_avatar_size"
+        android:title="Avatar Size"
+        android:defaultValue="medium"
+        android:entries="@array/avatar_size_options"
+        android:entryValues="@array/avatar_size_values" />
+
+    <!-- 4. Map theme -->
+    <ListPreference
+        android:key="pref_map_theme"
+        android:title="Map Theme"
+        android:defaultValue="default"
+        android:entries="@array/map_theme_options"
+        android:entryValues="@array/map_theme_values" />
+
+    <EditTextPreference
+        android:key="pref_avatar_name"
+        android:title="Avatar Name"
+        android:summary="Set the name of your avatar"
+        android:defaultValue="You"
+        android:inputType="text" />
+
+
+</PreferenceScreen>
